@@ -15,3 +15,5 @@ Pls don't re-upload or reuse the stuff inside without my consent, I'll allow you
 [Download or View Guide to Calc for Potatoes on Google Drive](https://drive.google.com/file/d/1ldWHfgFvYkt0-oscnGegDlFUjYiD1H7P/view)
 
 Enjoy! 
+
+![Views](https://komarev.com)
